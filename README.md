@@ -1,30 +1,54 @@
-# CleanSweep Pro 🧹
+# CleanSweep-Pro 🧹
 
-**CleanSweep Pro** is a dual-mode (CLI & GUI) automation tool designed to declutter chaotic directories. It instantly organizes files into semantic folders (Images, Documents, Installers, etc.) based on their extensions.
+CleanSweep-Pro is a simple yet powerful **Python file organizer** that automatically sorts and cleans up messy directories by grouping files into categorized folders based on file type.
+
+This tool works as a **Command-Line utility** (and optionally GUI if extended with a UI). It is lightweight, uses only standard libraries, and solves a real everyday problem — keeping download or project folders neat and structured.
+
+---
 
 ## 🚀 Features
-* **Dual Interface:** Runs as a **CLI** for scripts/automation and a **Modern GUI** (using `customtkinter`) for interactive use.
-* **Safety First:** Includes a **Dry Run** mode (default) to simulate moves before touching the filesystem.
-* **Threaded Performance:** File operations run on a background thread, ensuring the UI never freezes during large tasks.
-* **Conflict Handling:** Automatically skips files if a duplicate already exists in the destination.
 
-## 🛠️ Installation
+✔ Organizes files into meaningful folders  
+✔ Automatically creates category folders  
+✔ CLI-based, easy to use  
+✔ Safe by default — doesn’t delete anything  
+✔ Works with any target directory
 
-1.  **Clone the repository:**
-    ```bash
-    git clone [https://github.com/YOUR_USERNAME/CleanSweep-Pro.git](https://github.com/YOUR_USERNAME/CleanSweep-Pro.git)
-    cd CleanSweep-Pro
-    ```
+---
 
-2.  **Install Dependencies:**
-    This project uses `customtkinter` for the modern UI.
-    ```bash
-    python -m pip install customtkinter
-    ```
+## 🗃️ Supported Categories
 
-## 💻 Usage
+CleanSweep-Pro groups files into folders such as:
 
-### Option 1: Graphical Interface (GUI)
-Simply run the script without arguments:
+| Category     | Extensions Example |
+|--------------|---------------------|
+| Images       | `.png`, `.jpg`, `.jpeg`, `.gif` |
+| Documents    | `.pdf`, `.docx`, `.txt` |
+| Videos       | `.mp4`, `.mkv`, `.avi` |
+| Archives     | `.zip`, `.rar`, `.tar` |
+| Installers   | `.exe`, `.msi` |
+| Others       | Unrecognized extensions |
+
+*You can add more categories or extensions in the script as needed.*
+
+---
+
+## 🧠 How It Works
+
+When you run the script:
+
+1. It scans all files in the given directory.
+2. Detects file extensions and matches them to predefined categories.
+3. Creates folders for matched categories if not present.
+4. Moves files into their appropriate folders.
+5. Files with unknown extensions go into an `Others` directory.
+
+---
+
+## 📥 Installation
+
+Clone the repository:
+
 ```bash
-python clean_folder.py
+git clone https://github.com/prnv-byte/CleanSweep-Pro.git
+cd CleanSweep-Pro
